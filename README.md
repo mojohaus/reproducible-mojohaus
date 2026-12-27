@@ -11,6 +11,10 @@ For MojoHaus projects, we need to check reproducibility of latest SNAPSHOT/maste
 
 ## Reproducibility Results
 
+Follow a warning link to the corresponding `.compare` file for the build comparison.
+After updating the results, run [update-reproducibility-summary.sh](update-reproducibility-summary.sh)
+from the repository root to regenerate the table.
+
 <!-- BEGIN GENERATED CONTENT -->
 MojoHaus consists in 46 sub-projects:
 
