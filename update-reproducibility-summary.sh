@@ -12,7 +12,7 @@ countLatestOk=0
 sumLatestOk=0
 sumLatestKo=0
 prevDist=""
-for buildspec in `find mojo -name *.buildspec -print | sort`
+for buildspec in `find mojo -name '*.buildspec' -print | sort`
 do
   count=$(($count+1))
   # A buildspec may set centralLink for artifacts that were never published to Central.
